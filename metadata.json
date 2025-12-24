@@ -1,0 +1,7 @@
+{
+  "name": "Signature by Eleganza",
+  "description": "Une vitrine de prestige pour Signature by Eleganza, spécialisée en architecture d'intérieur, conception 3D et décoration d'excellence.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
